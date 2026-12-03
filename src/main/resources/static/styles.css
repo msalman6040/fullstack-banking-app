@@ -1,0 +1,6 @@
+body { background: #f4f6f9; }
+#accounts-body tr { cursor: pointer; }
+#accounts-body tr.table-active td { font-weight: 600; }
+.amount-in { color: #198754; }
+.amount-out { color: #dc3545; }
+.card-header { background: #fff; }
