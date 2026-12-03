@@ -4,6 +4,8 @@ A full-stack banking application where users can open checking and savings accou
 
 The focus is on the things that matter in real financial software: **money is never stored as floating point, every balance change is atomic and recorded in a ledger, overdrafts are blocked, and concurrent updates can't silently overwrite each other.**
 
+![SalBank dashboard](docs/dashboard.png)
+
 ## Features
 - **Accounts:** open checking or savings accounts with an optional opening deposit and a unique 10-digit account number
 - **Deposits and withdrawals:** validated amounts (positive, at most 2 decimal places), with overdraft protection
